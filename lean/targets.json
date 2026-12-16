@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-231550-EC28-CycleChordRestrictionForcesLinearEdgeBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "e5326fc5ec4b781a949dffcf029461e1be42b56b6d3289db202803eca08338b8",
+      "source": {
+        "revision": "a294e95c7f9051d0faec3713eb531ede9826b649",
+        "path": "README.md",
+        "sha256": "d8851e0564a9f4be92aaded44fb75bdf4caba87fb46b1a9e32b3d2e4193f6554",
+        "authors": [
+          "Hamburger",
+          "Szegedy"
+        ],
+        "locator": "Erdős Problems, Problem 642, main statement and the chord definition immediately after the attribution to Hamburger and Szegedy. The entry cites page 84 of Paul Erdős's Some recent problems and results in graph theory.",
+        "prior_credit": "Hamburger and Szegedy posed the question, according to the Erdős Problems entry. Chen, Erdős, and Staton obtained an upper bound of order n to the power three halves. Draganić, Methuku, Munhá Correia, and Sudakov improved the bound to order n times the eighth power of its logarithm. The Lean formulation follows the uniform bound in Formal Conjectures.\n\n据 Erdős Problems 条目，Hamburger 和 Szegedy 提出了本题。Chen、Erdős 和 Staton 得到顶点数的二分之三次幂量级上界。Draganić、Methuku、Munhá Correia 和 Sudakov 将上界改进为顶点数乘其对数的八次方的量级。Lean 命题沿用了 Formal Conjectures 中的统一上界表述。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $f(n)$ be the maximal number of edges in a graph on $n$ vertices such that all cycles have more vertices than chords. Is it true that $f(n)\\ll n$?\n\nEquivalently, is there an absolute constant $K>0$ such that $|E(G)|\\le K n$ for every such graph $G$ on $n$ vertices?",
+          "title": "A linear edge bound for graphs whose cycles have fewer chords than vertices",
+          "value": "The formal statement asks whether a strict chord restriction on each simple cycle forces a single linear edge bound for all graph sizes."
+        },
+        "zh": {
+          "statement": "设 $f(n)$ 是具有 $n$ 个顶点且每个圈的顶点数都严格多于其弦数的图的最大边数。是否有 $f(n)\\ll n$？\n\n等价地，是否存在绝对常数 $K>0$，使得对每个满足条件、具有 $n$ 个顶点的图 $G$，都有 $|E(G)|\\le K n$？",
+          "title": "每个圈的弦数都少于顶点数时，图的边数是否线性有界？",
+          "value": "该形式化检验每个简单圈的严格弦数限制能否推出统一的线性总边数上界，适用于任意顶点数。"
+        }
+      }
+    }
+  }
 }
